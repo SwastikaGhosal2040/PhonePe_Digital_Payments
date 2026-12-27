@@ -104,7 +104,7 @@ python scripts/flatten_pulse.py pulse/data data
 | Hypothesis | Method | Result |
 |---|---|---|
 | H₀: growth rates are equal in North-Eastern vs large states | t-test / Mann-Whitney on 2025 YoY % | 8 NE states 24–43% vs a median of 18.7% for the rest, Mann-Whitney p ≈ 1e-5. **Reject H₀** |
-| H₀: no quarterly seasonality | ANOVA of quarter share (2021–2025) | Q4 ≈ 28.6% vs Q1 ≈ 21.6% of annual value, p ≈ 1e-5 (trend growth also contributes, so de-trend for a stricter test) |
+| H₀: no quarterly seasonality | ANOVA of quarter share (2021–2025) | Q4 ≈ 28.6% vs Q1 ≈ 21.6% of annual value, p ≈ 1e-5 before removing growth. Quarter-on-quarter growth does not differ between quarters (p = 0.63), so there is no clear seasonality |
 | H₀: ATV is unrelated to users per merchant | Spearman correlation across states (2025) | ρ = 0.26, p = 0.13. **No significant relationship** |
 | Trend | Log-linear regression of value on time → implied growth rate | Compare with CAGR |
 
@@ -118,17 +118,17 @@ python scripts/flatten_pulse.py pulse/data data
 4. **Top states (2025 value):** Maharashtra 11.7%, Karnataka 11.6%, Telangana 10.9%, Andhra Pradesh 9.8%, Uttar Pradesh 8.7%. The southern states are over-represented relative to population.
 5. **District concentration:** **Bengaluru Urban alone did ₹7.9 lakh crore** in 2025, more than double the next district (Pune ₹3.6). The top 10 of 783 districts = **18%** of value.
 6. **Fastest growth is in the North-East:** 2025 YoY was Meghalaya +43%, Manipur +40%, Lakshadweep +35%, Assam +31%. The slowest were Rajasthan +13%, Tamil Nadu +16%, Puducherry +14%.
-7. **Scale:** about **712 M registered users** and **51 M merchants** (Q2 2026), roughly **14 users per merchant** nationally. Ladakh (88), Lakshadweep (47) and Meghalaya (45) are merchant-starved; Delhi and UP (11) are dense.
+7. **Scale:** about **712 M registered users** and **51 M merchants** (Q2 2026), roughly **14 users per merchant** nationally. Ladakh (94), Lakshadweep (49), Sikkim (43), Andaman & Nicobar (38) and Meghalaya (38) are merchant-starved; Delhi (11) and UP (12) are dense.
 8. **COVID effect:** value was flat between Q1 2020 (₹2.70 lakh crore) and Q2 2020 (₹2.65), then jumped **+48% in Q3 2020**. The pandemic accelerated digital adoption.
-9. **Seasonality:** Q4 carries ~28.6% of annual value vs Q1 ~21.6%. Festive season and growth momentum both contribute.
+9. **Seasonality:** Q4 carries ~28.6% of annual value vs Q1 ~21.6%. This is mostly growth during the year: once growth is removed, there is no clear seasonal pattern (p = 0.63).
 
 ## 7. Recommendations
 
-1. **Merchant onboarding where users per merchant is high:** Ladakh, the North-East and the island UTs, where users outnumber merchants 45–88 to 1.
+1. **Merchant onboarding where users per merchant is high:** Ladakh, Lakshadweep, Sikkim, Andaman & Nicobar and Meghalaya, where users outnumber merchants 38–94 to 1.
 2. **Ride the North-East growth** with regional-language marketing and offline-merchant QR drives. These are the fastest-growing markets.
 3. **Defend the south and the metros:** Bengaluru, Pune and Hyderabad are concentrated, high-value markets, so invest in merchant tools (credit, lending, analytics).
 4. **Monetise everyday payments:** falling ATV and a rising Retail share support small-ticket merchant products (soundbox, credit on UPI, BNPL).
-5. **Plan for Q4 peaks:** scale infrastructure and offers for festive quarters.
+5. **Plan capacity for steady growth:** volumes rise through the year, so scale infrastructure continuously rather than only for Q4.
 6. **Fill the data gaps:** demographic and device data are no longer published, so partner with surveys or internal data for user-level insights.
 
 ## 8. Deliverables
