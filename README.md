@@ -135,4 +135,40 @@ python scripts/flatten_pulse.py pulse/data data
 
 ## 8. Deliverables
 
-`phonepe_analysis.ipynb`, optional `app.py` (Streamlit) and SQL scripts, choropleth screenshots and an insights README.
+| Deliverable | Link |
+|---|---|
+| Analysis notebook | [phonepe_analysis.ipynb](phonepe_analysis.ipynb) |
+| Streamlit app | [app.py](app.py) · [live dashboard](https://phonepe-digital-payments-india.streamlit.app) |
+| SQL scripts | [01_schema.sql](sql/01_schema.sql) · [02_analysis.sql](sql/02_analysis.sql) · [load_to_db.py](scripts/load_to_db.py) |
+| Choropleth screenshots | [Value by state](images/choropleth_value_2025.png) · [Growth by state](images/choropleth_growth_2025.png) · [Users per merchant](images/choropleth_users_per_merchant.png) |
+| Interactive map | [choropleth_slider.html](images/choropleth_slider.html) (download it and open it in a browser) |
+| Insights README | [INSIGHTS.md](INSIGHTS.md) |
+
+### Answers to the key questions
+
+**1. How fast have transaction value and count grown? What is the CAGR?**
+From 2018 to 2025, value grew from ₹1.63 to ₹155.38 lakh crore, a **CAGR of 91.8%**. Count grew from 111 crore to 12,854 crore transactions, a **CAGR of 97.2%**. Growth is slowing: value rose 50% in 2023, 37% in 2024 and 20% in 2025.
+
+**2. How has the mix shifted between P2P, Retail (merchant) and Utility payments?**
+Merchant payments have taken over. These are shares of transaction count:
+
+| Type | 2018 | 2021 | 2025 |
+|---|---|---|---|
+| Retail (merchant) | 49% | 43% | **62%** |
+| P2P | 47% | 42% | 32% |
+| Utility | 3% | 15% | 6% |
+
+**3. Which states and districts dominate? Which are growing fastest?**
+- **Largest states (2025 value):** Maharashtra 11.7%, Karnataka 11.6%, Telangana 10.9%, Andhra Pradesh 9.8% and Uttar Pradesh 8.7%. Together they hold 53%.
+- **Largest districts:** Bengaluru Urban (₹7.9 lakh crore), Pune (₹3.6) and Rangareddy (₹3.5).
+- **Fastest-growing states (2024 to 2025):** Meghalaya 43%, Manipur 40% and Lakshadweep 35%.
+- **Fastest-growing districts:** Shopian 60%, West Garo Hills 59% and Kulgam 54%, among districts with at least ₹1,000 crore of value in 2024.
+
+**4. How does average transaction value (ATV) differ by state, and how is it trending?**
+In 2025 it ranged from ₹808 in Dadra and Nagar Haveli and Daman and Diu to ₹1,719 in Manipur. The national average fell from ₹1,827 in 2020 to **₹1,209 in 2025**, and it fell in all 36 states and union territories over that period.
+
+**5. Where are users high but merchants low (onboarding opportunity)?**
+The national figure is 14 users per merchant (2026 Q2). The widest gaps are in **Ladakh (94), Lakshadweep (49), Sikkim (43), Andaman & Nicobar (38), Meghalaya (38) and Goa (37)**. These are small markets, so the gap is large relative to their size, not in total users.
+
+**6. What was the COVID-19 effect, and is there quarterly seasonality?**
+Value slipped 2% in 2020 Q2, during the lockdown, then jumped 48% in Q3. The timing fits a COVID-19 effect but does not prove one. There is **no clear seasonality**: Q4 holds 28.6% of annual value against 21.6% for Q1, but that mostly reflects growth during the year (p = 0.63 once growth is removed).
