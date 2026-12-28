@@ -62,12 +62,13 @@ Data: PhonePe Pulse, 2018 Q1 to 2026 Q2, 36 states and union territories. ₹1 l
 
 | File | What it is |
 |---|---|
-| `phonepe_analysis.ipynb` | Full analysis: data checks, charts, maps and statistical tests |
+| `phonepe_analysis.ipynb` | Full analysis in two parts: business questions, then a 23-step EDA checklist |
 | `app.py` | Streamlit dashboard with year, quarter, metric and state filters |
 | `phonepe_data.py` | Data loading and cleaning, shared by the notebook and dashboard |
 | `sql/` | Table definitions and analysis queries |
 | `scripts/load_to_db.py` | Loads the CSVs into SQLite and runs the queries |
 | `images/` | Charts and maps, plus `choropleth_slider.html`, an interactive map to open in a browser |
+| `data/phonepe_cleaned.csv` | Cleaned district data with derived columns, made by the notebook |
 | `data/india_states.geojson` | State boundaries for the maps, from a [public gist by jbrobst](https://gist.github.com/jbrobst/56c13bbbf9d97d187fea01ca62ea5112) |
 
 ## Run it
