@@ -144,6 +144,6 @@ python scripts/flatten_pulse.py pulse/data data
 | 1. Growth and CAGR | [Insights: Growth](INSIGHTS.md#growth) | [Notebook](phonepe_analysis.ipynb), section 3 · [SQL Q1](sql/02_analysis.sql#L5-L18) |
 | 2. Payment mix | [Insights: Payment mix](INSIGHTS.md#payment-mix) | [Notebook](phonepe_analysis.ipynb), section 4 · [SQL Q2](sql/02_analysis.sql#L20-L26) |
 | 3. Top and fastest-growing states and districts | [Insights: Geography](INSIGHTS.md#geography) | [Notebook](phonepe_analysis.ipynb), section 5 · [SQL Q3 to Q5](sql/02_analysis.sql#L28-L53) |
-| 4. Average transaction value | Trend: [Insights: Growth](INSIGHTS.md#growth). By state: [Notebook](phonepe_analysis.ipynb), section 5, `atv` column | [Notebook](phonepe_analysis.ipynb), sections 3 and 5 · [SQL Q1](sql/02_analysis.sql#L5-L18) (trend) |
+| 4. Average transaction value | Trend: [Insights: Growth](INSIGHTS.md#growth). By state: [Insights: Average transaction value by state](INSIGHTS.md#average-transaction-value-by-state) | [Notebook](phonepe_analysis.ipynb), sections 3 and 5 · [SQL Q1](sql/02_analysis.sql#L5-L18) (trend) |
 | 5. High users, low merchants | [Insights: Users and merchants](INSIGHTS.md#users-and-merchants) | [Notebook](phonepe_analysis.ipynb), section 6 · [SQL Q6](sql/02_analysis.sql#L55-L64) |
 | 6. COVID-19 effect and seasonality | [Insights: COVID-19 and seasonality](INSIGHTS.md#covid-19-and-seasonality) | [Notebook](phonepe_analysis.ipynb), sections 7 and 8 |
