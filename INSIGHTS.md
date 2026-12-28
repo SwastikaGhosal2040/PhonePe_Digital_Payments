@@ -30,21 +30,6 @@ Data: PhonePe Pulse, 2018 Q1 to 2026 Q2, 36 states and union territories. ₹1 l
 
 ![Value growth by state, 2024 to 2025](images/choropleth_growth_2025.png)
 
-### Average transaction value by state
-
-The national average was ₹1,209 per transaction in 2025.
-
-| Highest | ₹ | Lowest | ₹ |
-|---|---|---|---|
-| Manipur | 1,719 | Dadra and Nagar Haveli and Daman and Diu | 808 |
-| Ladakh | 1,690 | Lakshadweep | 1,019 |
-| Nagaland | 1,479 | Chandigarh | 1,044 |
-| Andhra Pradesh | 1,451 | Assam | 1,052 |
-| Mizoram | 1,396 | Uttarakhand | 1,062 |
-
-- **Large states differ too:** among the five biggest by value, Andhra Pradesh (₹1,451) and Telangana (₹1,331) are above average, while Karnataka (₹1,167), Uttar Pradesh (₹1,160) and Maharashtra (₹1,082) are below it.
-- **Payments are getting smaller everywhere:** the average fell in all 36 states and union territories in 2025, and all are below their 2020 level.
-
 ## Users and merchants
 
 ![Registered users per merchant](images/choropleth_users_per_merchant.png)
